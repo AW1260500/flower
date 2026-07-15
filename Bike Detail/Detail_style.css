@@ -1,0 +1,64 @@
+.bike-detail,
+.bike-detail * {
+  box-sizing: border-box;
+}
+.bike-detail {
+  background: var(--primary-white, #ffffff);
+  border-radius: 16.76px;
+  border-style: solid;
+  border-color: var(--primary-black, #000000);
+  border-width: 2.1px;
+  padding: 16.76px 16.76px 33.52px 16.76px;
+  display: flex;
+  flex-direction: column;
+  gap: 16.76px;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  box-shadow: var(
+    --card-shadow-box-shadow,
+    10px 10px 0px 0px rgba(207, 97, 97, 1)
+  );
+}
+.bike-fat {
+  flex-shrink: 0;
+  width: 318.48px;
+  height: 268.19px;
+  position: relative;
+  object-fit: cover;
+}
+.fat-bike {
+  color: var(--primary-black, #000000);
+  text-align: center;
+  font-family: "Roboto-Regular", sans-serif;
+  font-size: 33.52381134033203px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+._100-000 {
+  color: var(--primary-black, #000000);
+  text-align: center;
+  font-family: "NotoSansJp-Regular", sans-serif;
+  font-size: 33.52381134033203px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.div {
+  color: #000000;
+  text-align: left;
+  font-family: var(--body-font-family, "NotoSansJp-Medium", sans-serif);
+  font-size: var(--body-font-size, 16px);
+  line-height: var(--body-line-height, 150%);
+  font-weight: var(--body-font-weight, 500);
+  position: relative;
+  width: 290px;
+}
+.close {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  position: relative;
+  overflow: visible;
+}

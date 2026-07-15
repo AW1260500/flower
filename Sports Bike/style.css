@@ -1,0 +1,229 @@
+.sports-bike,.sports-bike * {
+  box-sizing: border-box;
+}
+.sports-bike {
+  background: #ffffff;
+  height: 852px;
+  position: relative;
+  overflow: hidden;
+}
+.bike-image {
+  width: 393px;
+  height: 168px;
+  position: absolute;
+  left: 0px;
+  top: 120px;
+  object-fit: cover;
+}
+.sports-bike2 {
+  color: var(--primary-white, #ffffff);
+  text-align: center;
+  font-family: "FugazOne-Regular", sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  position: absolute;
+  left: 36px;
+  top: 163px;
+}
+.header {
+  background: var(--primary-white, #ffffff);
+  border-style: solid;
+  border-color: var(--primary-red, #cf6161);
+  border-width: 0px 0px 1px 0px;
+  padding: 0px 8px 0px 8px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 393px;
+  position: absolute;
+  left: 0px;
+  top: 59px;
+}
+.hamburger {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+.site-title {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 215px;
+  position: relative;
+}
+.bicycle {
+  flex-shrink: 0;
+  width: 45px;
+  height: 29.25px;
+  position: relative;
+  overflow: visible;
+}
+.bicycle-shop {
+  color: var(--primary-red, #cf6161);
+  text-align: left;
+  font-family: "Roboto-CondensedMedium", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: relative;
+}
+.material-symbols-search {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+.status-bar-i-phone {
+  background: var(--backgrounds-primary, #ffffff);
+  padding: 21px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 393px;
+  height: 50px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.frame {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.time {
+  padding: 0px 6px 0px 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+.time2 {
+  color: var(--labels-primary, #000000);
+  text-align: center;
+  font-family: "Roboto-SemiBold", sans-serif;
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 600;
+  position: relative;
+}
+.dynamic-island-spacer {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 124px;
+  height: 10px;
+  position: relative;
+}
+.levels {
+  padding: 0px 16px 0px 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+.cellular-connection {
+  flex-shrink: 0;
+  width: 19.2px;
+  height: 12.23px;
+  position: relative;
+  overflow: visible;
+}
+.wifi {
+  flex-shrink: 0;
+  width: 17.14px;
+  height: 12.33px;
+  position: relative;
+  overflow: visible;
+}
+.battery {
+  flex-shrink: 0;
+  width: 27.33px;
+  height: 13px;
+  position: relative;
+  overflow: visible;
+}
+.home-indicator {
+  background: var(--primary-white, #ffffff);
+  padding: 21px 129px 8px 129px;
+  width: 393px;
+  height: 34px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  bottom: 0px;
+}
+.home-indicator2 {
+  background: var(--labels-primary, #000000);
+  border-radius: 100px;
+  width: 144px;
+  height: 5px;
+  position: absolute;
+  left: calc(50% - -72.5px);
+  bottom: 8px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.product-list {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  width: 360px;
+  position: absolute;
+  left: 16px;
+  top: 336px;
+}
+.div {
+  color: var(--primary-black, #000000);
+  text-align: center;
+  font-family: "NotoSansJp-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.bike-bmx {
+  flex-shrink: 0;
+  width: 152px;
+  height: 128px;
+  position: relative;
+  object-fit: cover;
+}
+.bike-beach-2 {
+  flex-shrink: 0;
+  width: 152px;
+  height: 128px;
+  position: relative;
+  object-fit: cover;
+}
+.bike-beach-1 {
+  flex-shrink: 0;
+  width: 152px;
+  height: 128px;
+  position: relative;
+  object-fit: cover;
+}

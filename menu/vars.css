@@ -1,0 +1,29 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  --background-yellow: #ffffe0;
+
+  /* Fonts */
+  --heading-font-family: Roboto-Bold, sans-serif;
+  --heading-font-size: 32px;
+  --heading-line-height: normal;
+  --heading-font-weight: 700;
+  --heading-font-style: normal;
+  --body-font-family: NotoSansJp-Medium, sans-serif;
+  --body-font-size: 16px;
+  --body-line-height: 150%;
+  --body-font-weight: 500;
+  --body-font-style: normal;
+
+  /* Effects */
+  --card-shadow-box-shadow: 10px 10px 0px 0px rgba(207, 97, 97, 1);
+}
+/* Figma Color Variables of your File */
+[data--mode="mode-1"] {
+  /* mode-1 */
+  --primary-red: #cf6161;
+  --primary-white: #ffffff;
+  --primary-black: #000000;
+  --primary-blue: #1e90ff;
+  --input-gray: #cccccc;
+}
